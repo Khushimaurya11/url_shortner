@@ -12,7 +12,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "url-shortner-gamma-brown.vercel.app",
+    origin: process.env.CLIENT_URL || "https://url-shortner-gamma-brown.vercel.app",
     credentials: true,
   })
 );
