@@ -12,12 +12,6 @@ const features = [
   { label: "REST API", desc: "Automate link creation and retrieval with our developer-first JSON API." },
 ];
 
-const stats = [
-  { value: "2.4B+", label: "Links Shortened" },
-  { value: "98.9%", label: "Uptime SLA" },
-  { value: "180ms", label: "Avg. Redirect" },
-  { value: "150+", label: "Countries Served" },
-];
 
 export default function Home() {
   const { isAuthenticated } = useAuth();
@@ -113,16 +107,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section style={{ borderTop: "1px solid rgba(99,102,241,0.1)", borderBottom: "1px solid rgba(99,102,241,0.1)", padding: "32px 24px" }}>
-        <div className="max-w-4xl mx-auto" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "24px", textAlign: "center" }}>
-          {stats.map((s) => (
-            <div key={s.label}>
-              <p style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "1.8rem", color: "#f0f2ff", letterSpacing: "-0.02em" }}>{s.value}</p>
-              <p style={{ fontSize: "0.8rem", color: "#6b7a9e", marginTop: "4px" }}>{s.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
 
       <section className="max-w-5xl mx-auto px-6 py-20">
         <div className="text-center mb-14">
@@ -155,7 +139,7 @@ export default function Home() {
         <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(1.8rem, 4vw, 2.8rem)", color: "#f0f2ff", letterSpacing: "-0.02em", marginBottom: "16px" }}>
           Start shortening for free
         </h2>
-        <p style={{ fontSize: "1rem", color: "#94a3c8", marginBottom: "32px" }}>Join 42,000+ teams already using Snipify to power their links.</p>
+        <p style={{ fontSize: "1rem", color: "#94a3c8", marginBottom: "32px" }}>Join teams already using Snipify to power their links.</p>
         <button
           onClick={() => navigate(isAuthenticated ? "/dashboard" : "/register")}
           style={{ background: "linear-gradient(135deg, #6366f1, #8b5cf6)", color: "#fff", fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "1rem", borderRadius: "12px", padding: "16px 40px", cursor: "pointer", border: "none" }}
